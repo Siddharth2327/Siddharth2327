@@ -1,9 +1,23 @@
-
+<!--
+  ============================================================
+  GITHUB PROFILE README — Siddharth
+  ------------------------------------------------------------
+  HOW TO USE:
+  1. Replace YOUR_GITHUB_USERNAME everywhere with your actual
+     GitHub username (used in stats/streak/trophy/visitor URLs).
+  2. Replace all link placeholders marked with <!-- REPLACE --> 
+     comments: YOUR_LINKEDIN_URL, YOUR_PORTFOLIO_URL,
+     YOUR_FREELANCE_WEBSITE, YOUR_INSTAGRAM, YOUR_EMAIL,
+     and each project's GitHub/Live Demo links.
+  3. Save this file as README.md inside a repo named exactly
+     the same as your GitHub username (a "profile repo").
+  ============================================================
+-->
 
 <div align="center">
 
 <!-- Typing animation hero -->
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Siddharth;Frontend+%7C+Full+Stack+MERN+Dev;AI+Product+Builder;Building+AI-Powered+SaaS+Products" alt="Typing SVG" />
 </a>
 
@@ -14,7 +28,9 @@
 
 <br/>
 
-[![Classy Solutions](https://img.shields.io/badge/🔗_Classy_Solutions-Website_%26_SEO_Agency-38BDF8?style=for-the-badge&labelColor=0D1117)](https://classysolutions.netlify.app/)
+<a href="https://classysolutions.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/🔗_Classy_Solutions-Website_%26_SEO_Agency-38BDF8?style=for-the-badge&labelColor=0D1117" alt="Classy Solutions" />
+</a>
 
 </div>
 
@@ -141,7 +157,9 @@ AI-powered restaurant operating system with analytics, menu engineering, AI insi
 
 `React` `Node.js` `MongoDB` `Express`
 
-[![Interested](https://img.shields.io/badge/💬_Interested_in_this_idea%3F-Share_your_thoughts-38BDF8?style=flat-square)](mailto:siddhusiddharth@proton.me?subject=Idea%3A%20Restaurant%20AI%20Intelligence%20Platform)
+<a href="mailto:siddhusiddharth@proton.me?subject=Idea%3A%20Restaurant%20AI%20Intelligence%20Platform" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/💬_Interested_in_this_idea%3F-Share_your_thoughts-38BDF8?style=flat-square" alt="Interested" />
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -149,7 +167,9 @@ AI-powered restaurant operating system with analytics, menu engineering, AI insi
 ### 🎯 Classy Solutions
 Website & SEO management agency — a modern, conversion-focused landing page built to showcase their web design and SEO services.
 
-[![Website](https://img.shields.io/badge/Visit-Website-38BDF8?style=flat-square&logo=googlechrome&logoColor=white)](https://classysolutions.netlify.app/)
+<a href="https://classysolutions.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Visit-Website-38BDF8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
 
 </td>
 </tr>
@@ -160,8 +180,12 @@ Website & SEO management agency — a modern, conversion-focused landing page bu
 Corporate website developed for a Malaysian HR and immigration company — cinematic hero sections, responsive layouts, and modern UI.
 
 <!-- REPLACE with actual repo/site links -->
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME)
-[![Website](https://img.shields.io/badge/Visit-Website-38BDF8?style=flat-square&logo=googlechrome&logoColor=white)](YOUR_WEBSITE_URL)
+<a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github" alt="GitHub" />
+</a>
+<a href="YOUR_WEBSITE_URL" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Visit-Website-38BDF8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -170,8 +194,12 @@ Corporate website developed for a Malaysian HR and immigration company — cinem
 Personal portfolio showcasing my projects, experience, and skill set with a clean, modern design.
 
 <!-- REPLACE with actual repo link -->
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME)
-[![Portfolio](https://img.shields.io/badge/View-Portfolio-38BDF8?style=flat-square&logo=googlechrome&logoColor=white)](https://siddharth-sde.netlify.app/)
+<a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github" alt="GitHub" />
+</a>
+<a href="https://siddharth-sde.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/View-Portfolio-38BDF8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
 
 </td>
 </tr>
@@ -206,11 +234,21 @@ Personal portfolio showcasing my projects, experience, and skill set with a clea
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddharth-m-842880246/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://siddharth-sde.netlify.app/)
-[![Classy Solutions](https://img.shields.io/badge/Classy_Solutions-1DA1F2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://classysolutions.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddhusiddharth@proton.me)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+<a href="https://www.linkedin.com/in/siddharth-m-842880246/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://siddharth-sde.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://classysolutions.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Classy_Solutions-1DA1F2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Classy Solutions" />
+</a>
+<a href="mailto:siddhusiddharth@proton.me" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
 
