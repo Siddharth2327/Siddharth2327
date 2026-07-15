@@ -1,18 +1,4 @@
-<!--
-  ============================================================
-  GITHUB PROFILE README — Siddharth
-  ------------------------------------------------------------
-  HOW TO USE:
-  1. Replace YOUR_GITHUB_USERNAME everywhere with your actual
-     GitHub username (used in stats/streak/trophy/visitor URLs).
-  2. Replace all link placeholders marked with <!-- REPLACE --> 
-     comments: YOUR_LINKEDIN_URL, YOUR_PORTFOLIO_URL,
-     YOUR_FREELANCE_WEBSITE, YOUR_INSTAGRAM, YOUR_EMAIL,
-     and each project's GitHub/Live Demo links.
-  3. Save this file as README.md inside a repo named exactly
-     the same as your GitHub username (a "profile repo").
-  ============================================================
--->
+
 
 <div align="center">
 
@@ -25,6 +11,10 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=38BDF8&labelColor=0D1117)
+
+<br/>
+
+[![Classy Solutions](https://img.shields.io/badge/🔗_Classy_Solutions-Website_%26_SEO_Agency-38BDF8?style=for-the-badge&labelColor=0D1117)](https://classysolutions.netlify.app/)
 
 </div>
 
@@ -146,26 +136,20 @@ System Design · Docker · Kubernetes · Microservices
 <tr>
 <td width="50%" valign="top">
 
-### 🍽️ Restaurant AI Platform
+### 🍽️ Restaurant AI Platform · *In Progress*
 AI-powered restaurant operating system with analytics, menu engineering, AI insights, KPI dashboards, POS integrations, customer intelligence, inventory prediction, and smart business recommendations.
 
 `React` `Node.js` `MongoDB` `Express`
 
-<!-- REPLACE with actual repo/demo links -->
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-38BDF8?style=flat-square&logo=vercel&logoColor=white)](YOUR_LIVE_DEMO_URL)
+[![Interested](https://img.shields.io/badge/💬_Interested_in_this_idea%3F-Share_your_thoughts-38BDF8?style=flat-square)](mailto:siddhusiddharth@proton.me?subject=Idea%3A%20Restaurant%20AI%20Intelligence%20Platform)
 
 </td>
 <td width="50%" valign="top">
 
-### 📄 Employee SuperDocs
-AI-powered document editing platform that edits documents directly while preserving formatting — built with a REST API, an MCP server, and integrated AI agent workflows.
+### 🎯 Classy Solutions
+Website & SEO management agency — a modern, conversion-focused landing page built to showcase their web design and SEO services.
 
-`REST API` `MCP Server` `AI Agents`
-
-<!-- REPLACE with actual repo/demo links -->
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME)
-[![Demo](https://img.shields.io/badge/Live-Demo-38BDF8?style=flat-square&logo=vercel&logoColor=white)](YOUR_DEMO_URL)
+[![Website](https://img.shields.io/badge/Visit-Website-38BDF8?style=flat-square&logo=googlechrome&logoColor=white)](https://classysolutions.netlify.app/)
 
 </td>
 </tr>
@@ -185,9 +169,9 @@ Corporate website developed for a Malaysian HR and immigration company — cinem
 ### 🌐 Portfolio Website
 Personal portfolio showcasing my projects, experience, and skill set with a clean, modern design.
 
-<!-- REPLACE with actual repo/portfolio links -->
+<!-- REPLACE with actual repo link -->
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME)
-[![Portfolio](https://img.shields.io/badge/View-Portfolio-38BDF8?style=flat-square&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/View-Portfolio-38BDF8?style=flat-square&logo=googlechrome&logoColor=white)](https://siddharth-sde.netlify.app/)
 
 </td>
 </tr>
@@ -222,12 +206,10 @@ Personal portfolio showcasing my projects, experience, and skill set with a clea
 
 <div align="center">
 
-<!-- REPLACE each URL below with your actual profile links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![Freelance](https://img.shields.io/badge/Freelance-1DA1F2?style=for-the-badge&logo=fiverr&logoColor=white)](YOUR_FREELANCE_WEBSITE)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddharth-m-842880246/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://siddharth-sde.netlify.app/)
+[![Classy Solutions](https://img.shields.io/badge/Classy_Solutions-1DA1F2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://classysolutions.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddhusiddharth@proton.me)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
