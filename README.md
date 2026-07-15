@@ -60,8 +60,8 @@
 **🍽️ AI Restaurant Intelligence Platform**
 An AI-driven operating system for restaurants — analytics, menu engineering, KPI dashboards, and business recommendations.
 
-**📄 Employee SuperDocs**
-AI-powered document editing platform that intelligently edits documents while preserving formatting.
+**🍄 Mushroom Growth Racks — IoT Controller**
+A smart IoT-based control system for mushroom growth racks, with a mobile app for real-time monitoring and remote control of humidity, temperature, and other environmental parameters.
 
 </td>
 <td width="50%" valign="top">
