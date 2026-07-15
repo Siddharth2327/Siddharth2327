@@ -1,18 +1,4 @@
-<!--
-  ============================================================
-  GITHUB PROFILE README — Siddharth
-  ------------------------------------------------------------
-  HOW TO USE:
-  1. Replace YOUR_GITHUB_USERNAME everywhere with your actual
-     GitHub username (used in stats/streak/trophy/visitor URLs).
-  2. Replace all link placeholders marked with <!-- REPLACE --> 
-     comments: YOUR_LINKEDIN_URL, YOUR_PORTFOLIO_URL,
-     YOUR_FREELANCE_WEBSITE, YOUR_INSTAGRAM, YOUR_EMAIL,
-     and each project's GitHub/Live Demo links.
-  3. Save this file as README.md inside a repo named exactly
-     the same as your GitHub username (a "profile repo").
-  ============================================================
--->
+
 
 <div align="center">
 
